@@ -1,0 +1,7 @@
+Options -Indexes
+<IfModule mod_alias.c>
+RedirectMatch 404 "(^|/)\."
+</IfModule>
+<FilesMatch "(?i)\.(md|sql|bundle|zip|bak|log|ini|env)$">
+    Require all denied
+</FilesMatch>
