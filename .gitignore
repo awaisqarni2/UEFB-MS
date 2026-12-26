@@ -1,0 +1,22 @@
+# Installed dependencies
+node_modules/
+/vendor/
+
+# Installed agent skills and generated design previews
+/.agents/skills/
+/.taste-skill/
+
+# Local environment settings
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Local logs and test caches
+*.log
+.phpunit.cache/
+.phpunit.result.cache
+
+# OS metadata
+.DS_Store
+Thumbs.db
